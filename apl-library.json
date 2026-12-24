@@ -1,0 +1,20 @@
+{
+  "name": "acmclient",
+  "package": "acmclient",
+  "version": "1.0.0",
+  "title": "مكتبة acmclient للغة APL",
+  "description": "مكتبة acmclient للغة APL. كلمات عربية للغة APL تلف حزمة acmclient.",
+  "entry": "acmclient_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "acmclient"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "acmclient"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-acmclient"
+}
