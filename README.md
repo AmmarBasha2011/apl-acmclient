@@ -1,3 +1,5 @@
+Last updated: 2026-12-24
+
 # مكتبة acmclient للغة APL
 
 مكتبة acmclient للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `acmclient`.
